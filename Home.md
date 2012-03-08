@@ -2,5 +2,5 @@ Welcome to the moq wiki!
 
 Hangouts are held at http://kzu.to/moqhangout.
 
-## Hangout notes:
-* [Intro](wiki/Hangouts-Intro)
+## Hangouts:
+* [Hangout 1: Intro](wiki/Hangouts-Intro)
