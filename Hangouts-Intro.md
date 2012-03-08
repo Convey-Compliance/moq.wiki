@@ -37,3 +37,7 @@ Summary notes from Hangout #1.
                 * send pull request (entire branch): allows evolving the pull request code iteratively. We prefer this (option 2).
 * AgileZen (story tracking)
 * TeamCity CI
+
+# Comments
+
+A test comment. Not the same as the discussion tab on media wiki though.
