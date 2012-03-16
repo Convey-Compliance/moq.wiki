@@ -41,4 +41,5 @@ Summary notes from Hangout #1.
 # Comments
 
 A test comment. Not the same as the discussion tab on media wiki though.
+
 @kzu: Nate (from AgileZen) mentioned you can link to a story AND a github issue by using different notation. zen-123 (story card) and #123 (github issue, as usual). This is pretty great :)
