@@ -1,0 +1,1 @@
+These are the requirements for a new version of Moq, based on the experience and learning gathered over the years of its very successful previous versions.
