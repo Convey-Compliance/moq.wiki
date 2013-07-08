@@ -1,6 +1,6 @@
 Welcome to the moq wiki!
 
-We're collecting [Moq vNext requirements](wiki/MoqRequirements).
+We're collecting [Moq vNext requirements](wiki/Requirements).
 
 
 ## Hangouts:
