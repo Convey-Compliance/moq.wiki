@@ -13,7 +13,7 @@ and edit your project file adding the following:
 </Compile>
 ```
 
-You also have to include castle.core code if you don't have it already:
+You also have to include castle.core code ( https://github.com/Convey-Compliance/Castle.Core-READONLY ) if you don't have it already:
 
 ```xml
 <Compile Include="..\__submodules\Castle.Core-READONLY\src\Castle.Core\**\*.cs" Exclude="..\__submodules\Castle.Core-READONLY\src\Castle.Core\Core\Resource\_ConfigResource.cs">
