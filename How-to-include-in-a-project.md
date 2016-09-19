@@ -5,12 +5,12 @@ To include moq in your project directly without using a compiled assembly, make 
 and edit your project file adding the following:
 
 ```xml
-    <Compile Include="..\__submodules\moq\spikes\v5\moq.sdk\**\*.cs" Exclude="..\__submodules\moq\spikes\v5\Moq.Sdk\Properties\AssemblyInfo.cs">
-      <Link>Refs\moq.sdk\%(RecursiveDir)%(FileName)</Link>
-    </Compile>
-    <Compile Include="..\__submodules\moq\spikes\v5\moq\**\*.cs" Exclude="..\__submodules\moq\spikes\v5\Moq\Properties\AssemblyInfo.cs">
-      <Link>Refs\moq\%(RecursiveDir)%(FileName)</Link>
-    </Compile>
+<Compile Include="..\__submodules\moq\spikes\v5\moq.sdk\**\*.cs" Exclude="..\__submodules\moq\spikes\v5\Moq.Sdk\Properties\AssemblyInfo.cs">
+  <Link>Refs\moq.sdk\%(RecursiveDir)%(FileName)</Link>
+</Compile>
+<Compile Include="..\__submodules\moq\spikes\v5\moq\**\*.cs" Exclude="..\__submodules\moq\spikes\v5\Moq\Properties\AssemblyInfo.cs">
+  <Link>Refs\moq\%(RecursiveDir)%(FileName)</Link>
+</Compile>
 ```
 
 You also have to include castle.core code if you don't have it already:
