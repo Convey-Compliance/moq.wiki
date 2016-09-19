@@ -1,6 +1,6 @@
 To include moq in your project directly without using a compiled assembly, make sure to disable the current compiler warnings:
 
-<NoWarn>3014;3001;3003;3021</NoWarn>
+3014;3001;3003;3021
 
 and edit your project file adding the following:
 
@@ -11,4 +11,10 @@ and edit your project file adding the following:
       <Link>Refs\moq\%(RecursiveDir)%(FileName)</Link>
     </Compile>
 
-Replace this path ..\__submodules\moq with whatever path you used to clone this submodule.
+You also have to include castle.core code if you don't have it already:
+
+<Compile Include="..\__submodules\Castle.Core-READONLY\src\Castle.Core\**\*.cs" Exclude="..\__submodules\Castle.Core-READONLY\src\Castle.Core\Core\Resource\_ConfigResource.cs">
+  <Link>Refs\Castle.Core\%(RecursiveDir)%(FileName)</Link>
+</Compile>
+
+Replace this path ..\__submodules\moq and ..\__submodules\Castle.Core-READONLY with whatever path you used to clone this submodule.
